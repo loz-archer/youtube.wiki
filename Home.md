@@ -1,4 +1,11 @@
-Welcome to the [Loz Archer YouTube](https://www.youtube.com/@loz_archer) wiki!
+Welcome to the Loz Archer YouTube Channel wiki!
+
+<img src="https://github.com/user-attachments/assets/1d24a7ad-9b5f-4366-a59e-ac4d2eb2295c" width="200" height="200">
+
+***
+
+[Go to YouTube Channel](https://www.youtube.com/@loz_archer)   
 
 [PC Spec & Quest 2 Settings](https://github.com/loz-archer/youtube/wiki/PC-Spec-&-Quest-2-PCVR-Settings)   
+
 [Le Mans Ultimate Graphic Settings](https://github.com/loz-archer/youtube/wiki/Le-Mans-Ultimate-VR-Graphic-Settings)
