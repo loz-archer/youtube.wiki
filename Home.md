@@ -1,1 +1,1 @@
-Welcome to the [youtube ](https://www.youtube.com/@loz_archer) wiki!
+Welcome to the [Loz Archer YouTube](https://www.youtube.com/@loz_archer) wiki!
