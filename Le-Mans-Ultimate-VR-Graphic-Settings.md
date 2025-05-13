@@ -10,7 +10,7 @@ Last Updated: 13th May 2025
 
 With the aim of keeping frame rendering in the green without any reprojection, 'Road Reflection' and 'Environment Reflection' caused the biggest hit to performance, more noticeable at night under the lights of Bahrain with cars in the mirrors.
 
-I need to investigate 'Post Effects' more to see what the difference is. On first glace, it seems quite minimal between Low and High so I kept it Low as it does impact performance, whatever it is doing.
+I need to investigate 'Post Effects' more to see what the difference is. On first glance, it seems quite minimal between Low and High so I kept it Low as it does impact performance, whatever it is doing.
 
 I noticed specific car details would pop in and out depending on distance with 'Opponent Detail' set to high, specifically the Ferrari badge on the back of the GT3's so I increased that to Ultra which stopped that happening. I can't stand little things like that.
 
