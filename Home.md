@@ -7,7 +7,8 @@ Welcome to the Loz Archer YouTube Channel wiki!
 ## General
 
 [Go to YouTube Channel](https://www.youtube.com/@loz_archer)   
-[PC Spec & Quest 2 Settings](https://github.com/loz-archer/youtube/wiki/PC-Spec-&-Quest-2-PCVR-Settings)   
+[PC Spec & Quest 2 Settings](https://github.com/loz-archer/youtube/wiki/PC-Spec-&-Quest-2-PCVR-Settings)    
+[Sim Racing Gear](https://github.com/loz-archer/youtube/wiki/Sim-Racing-Gear)
 
 ## Games
 
