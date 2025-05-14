@@ -2,7 +2,8 @@
 
 [Home](https://github.com/loz-archer/youtube/wiki)   
 [PC Spec & Quest 2 PCVR Settings](https://github.com/loz-archer/youtube/wiki/PC-Spec-&-Quest-2-PCVR-Settings)   
-[Sim Racing Gear](https://github.com/loz-archer/youtube/wiki/Sim-Racing-Gear)
+[Sim Racing Gear](https://github.com/loz-archer/youtube/wiki/Sim-Racing-Gear)   
+[Moza R9 PitHouse Settings](https://github.com/loz-archer/youtube/wiki/Moza-R9-(V2)-FFB)
 
 # Games
 
