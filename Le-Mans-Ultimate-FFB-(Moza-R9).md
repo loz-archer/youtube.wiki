@@ -1,6 +1,7 @@
 Most important settings for my Moza R9 in LMU
 
 * Set the "Steering Wheel Maximum Rotation" to match your Moza Pithouse value.
+* Turn off "Steering wheel rotation from driver"
 * Invert the FFB
 * Calibrate
 
