@@ -10,4 +10,5 @@
 
 ## Games
 
-[Le Mans Ultimate Graphic Settings](https://github.com/loz-archer/youtube/wiki/Le-Mans-Ultimate-VR-Graphic-Settings)
+[Le Mans Ultimate: Graphic Settings](https://github.com/loz-archer/youtube/wiki/Le-Mans-Ultimate-VR-Graphic-Settings)   
+[Le Mans Ultimate: Moza R9 FFB](https://github.com/loz-archer/youtube/wiki/Le-Mans-Ultimate-FFB-(Moza-R9))
