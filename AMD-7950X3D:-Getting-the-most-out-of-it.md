@@ -16,7 +16,8 @@ Logic told me I needed to set my CPPC value in my BIOS to "Frequency" mode, ensu
 
 ![MSI_Search_ 2025-05-15-08-55-42  1](https://github.com/user-attachments/assets/029d1c3c-c695-4230-9389-a82b741764a9)
 
-I found a few apps that could help control CPU affinity automatically. Most information I found recommended Process Lasso but I found it overkill for my needs.   
+I found a few apps that could help control CPU affinity automatically. Most information I found recommended Process Lasso but I found it overkill for my needs.
+
 Instead I found an app called [Process Governor](https://github.com/SystemXFiles/process-governor) which has been reliable, excellent and very easy to use.   
 The only issue I have now is ensuring I add any new games into the Process Governor list so it can force their affinity onto the first 16 threads (the 3D cores). It only takes a second and my performance has been spot on and solid ever since. No more guess work, I now know what's going on with my system.
 
