@@ -2,6 +2,7 @@
 
 [Home](https://github.com/loz-archer/youtube/wiki)   
 [PC Spec & Quest 2 PCVR Settings](https://github.com/loz-archer/youtube/wiki/PC-Spec-&-Quest-2-PCVR-Settings)   
+[AMD 7950X3D](https://github.com/loz-archer/youtube/wiki/AMD-7950X3D:-Getting-the-most-out-of-it)   
 [Sim Racing Gear](https://github.com/loz-archer/youtube/wiki/Sim-Racing-Gear)   
 [Moza R9 PitHouse Settings](https://github.com/loz-archer/youtube/wiki/Moza-R9-(V2)-FFB)
 
