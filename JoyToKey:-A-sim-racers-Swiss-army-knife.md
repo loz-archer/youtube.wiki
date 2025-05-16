@@ -10,7 +10,7 @@ You sacrifice one button to gain over 30 in regard to the GSV2P wheel.
 The Moza joysticks on my GSV2P and my RSV2 wheels are very sensitive. Being in VR you do everything by feel and you need to be very precise with these joysticks. If you happen to be slightly diagonal, you can very easily change a value in your games in-car multi-function display (MFD).   
 JoyToKey allows me to swallow those diagonal presses so they do nothing. It's a very simply fix to a frustrating and potential race ruining problem.
 
-JoyToKey does exactly what it sounds like, you bind a button on your controller which triggers a key on your keyboard. Aside from the steering and pedals, in your games you no longer bind controls to your wheel, you bind the controls to your keyboard. For instance, in your game you would use the "L" character to turn your car lights on or off. In JoyToKey you then select a button on your device(s) to trigger the "L" character. *Easy!*
+[JoyToKey](https://joytokey.net/en/) does exactly what it sounds like, you bind a button on your controller which triggers a key on your keyboard. Aside from the steering and pedals, in your games you no longer bind controls to your wheel, you bind the controls to your keyboard. For instance, in your game you would use the "L" character to turn your car lights on or off. In JoyToKey you then select a button on your device(s) to trigger the "L" character. *Easy!*
 
 I'll guide you through the setup process, it's easy but it has a few gotchas you can prevent if you know to expect them. 
 
