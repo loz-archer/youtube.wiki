@@ -4,7 +4,7 @@
 - Moza RS (V2)
 - Next Level Racing Wheel Stand 2.0
 - SimHound Fingerless Racing Gloves
-- Button Box (https://www.etsy.com/uk/listing/1229011605/20-function-usb-button-box-with-brake)
+- Button Box (From Etsy)
 - ... and a Boulies office chair with lockable castors.
 
 ***
