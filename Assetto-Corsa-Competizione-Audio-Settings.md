@@ -1,6 +1,6 @@
 Last Updated: **26th June 2025**
 
-Audio Device: **SteelSeries GameBuds (Xbox edition)** running through the "iRacing" pre-set within SteelSeries Sonar.   
+Audio Device: **SteelSeries GameBuds (Xbox edition)**.   
 
 _Note: Audio plays a big part in my immersion whilst driving. I felt ACC's levels were all over the place by default so I have amended them with the following._   
 
