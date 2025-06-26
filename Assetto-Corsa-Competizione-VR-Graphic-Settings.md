@@ -61,6 +61,8 @@ Controls anisotropic filtering in Unreal Engine — a technique that improves th
 - `16`: Sharpest
 
 
+***
 
 
+I keep vertical sync off in all games as I control that via the Nvidia control panel where I have "Max Frame Rate" locked to 72 fps to match the Quest 2 headset.
 
