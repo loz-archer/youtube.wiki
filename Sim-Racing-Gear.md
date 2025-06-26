@@ -18,4 +18,5 @@
 * All office chairs have a gas cylinder to raise and lower the chair... this one seems to be wearing out as I use it daily. My much cheaper office chair I replaced didn't do this even after 5 years. I've not had the Boulies for very long at all.
 * The lever that allows you to change the height of the chair is very weak and flexes when I use it.
 
-I don't think Boulies had a use case like mine in mind when they designed this chair. Raising and lowering several times a day with a horizontal force being made against it whilst I brake. I'd look elsewhere if you were thinking about getting a Boulies as an occasional racing seat.
+I don't think Boulies had a use case like mine in mind when they designed this chair. Raising and lowering several times a day with a horizontal force being made against it whilst I brake.   
+I'd look elsewhere if you were thinking about getting a Boulies as an occasional racing seat.
