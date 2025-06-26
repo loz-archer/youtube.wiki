@@ -17,3 +17,4 @@
 
 [Assetto Corsa Competizione: VR Graphic Settings](https://github.com/loz-archer/youtube/wiki/Assetto-Corsa-Competizione-VR-Graphic-Settings)   
 [Assetto Corsa Competizione: Audio Settings](https://github.com/loz-archer/youtube/wiki/Assetto-Corsa-Competizione-Audio-Settings)   
+[Assetto Corsa Competizione: Assist Settings](https://github.com/loz-archer/youtube/wiki/Assetto-Corsa-Competizione-Assist-Settings)   
