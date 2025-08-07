@@ -18,6 +18,8 @@ I run nearly all my VR games via SteamVR where possible. SteamVR acts as a broke
 
 ## Disable "Asynchronous Spacewarp (ASW)"
 
+I don't know about you but I hate ASW. This will disable it without having to worry about changing settings in Oculus Debug Tool or other things that get reset. I've been using it for a few months without any issue.
+
 Using **regedit**:   
 - Go to: `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Oculus`.
 - Create a new `DWORD` with a name of: `AswDisabled`
